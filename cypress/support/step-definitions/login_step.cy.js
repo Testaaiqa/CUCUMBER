@@ -1,6 +1,8 @@
 import { Given, When, Then } from 'cypress-cucumber-preprocessor/steps'
 import login_page from '../pages/login_page';
-import { email, senha } from '../../fixtures/example.json'
+// import { email, senha } from '../../fixtures/example.json'
+const email = process.env.EMAIL_AUTO;
+const senha = process.env.SENHA;
 
 
 
